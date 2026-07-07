@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body text-navy-800 bg-white antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    @apply font-display;
+  }
+  ::selection {
+    @apply bg-emerald-200 text-navy-900;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .glass-panel {
+    @apply rounded-2xl border border-white/60 bg-white/70 shadow-soft backdrop-blur-md;
+  }
+  .glass-panel-dark {
+    @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2;
+  }
+  .btn-primary {
+    @apply btn bg-emerald-600 text-white shadow-soft hover:-translate-y-0.5 hover:bg-emerald-500 hover:shadow-glow;
+  }
+  .btn-secondary {
+    @apply btn border border-navy-200 bg-white text-navy-800 hover:-translate-y-0.5 hover:border-emerald-400 hover:text-emerald-700;
+  }
+  .btn-dark {
+    @apply btn bg-navy-900 text-white hover:-translate-y-0.5 hover:bg-navy-800;
+  }
+  .btn-ghost-light {
+    @apply btn border border-white/25 bg-white/10 text-white backdrop-blur-sm hover:-translate-y-0.5 hover:bg-white/20;
+  }
+  .card {
+    @apply rounded-2xl border border-navy-100 bg-white shadow-soft transition-all duration-300;
+  }
+  .card-hover {
+    @apply hover:-translate-y-1 hover:border-emerald-200 hover:shadow-lift;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.2em] text-emerald-600;
+  }
+}
